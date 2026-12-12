@@ -4,10 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sammy Site</title>
-    <meta
-      name="description"
-      content="Sam Putnam, MBA — Principal Technical Program Manager focused on AI-driven program leadership, enterprise-scale delivery, and cloud platform strategy."
-    />
+    <meta name="description" content="Sam Putnam's projects: career, experiments and trip plans." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,144 +19,73 @@
   <body>
     <div class="page-shell">
       <header class="site-header">
-        <a class="brand" href="#top">sammysite.com</a>
+        <a class="brand" href="./">sammysite.com</a>
         <nav class="nav">
-          <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a href="#contact">Contact</a>
+          <a href="work.html">Career</a>
+          <a href="https://www.linkedin.com/in/sam-putnam-mba-2b4143a/" target="_blank" rel="noreferrer">LinkedIn</a>
         </nav>
       </header>
 
       <main id="top">
-        <section class="status-bar">
-          <p>Woodinville, Washington. Principal Technical Program Manager. Open to program leadership roles.</p>
-          <a href="https://www.linkedin.com/in/sam-putnam-mba-2b4143a/" target="_blank" rel="noreferrer">LinkedIn</a>
-        </section>
-
-        <section class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow">AI-driven program leadership</p>
-            <h1>
-              Sam Putnam, MBA
-              <span>Principal Technical Program Manager</span>
-            </h1>
-          </div>
-          <div class="hero-meta">
-            <p class="lede">
-              AI-driven program leadership, enterprise-scale delivery, and cloud
-              and platform strategy. Experience leading global programs that
-              improve service reliability, modernize internal platforms, and
-              deliver stronger customer and engineering outcomes.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#about">Overview</a>
-              <a class="button button-secondary" href="#work">Focus areas</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="grid-section" id="about">
-          <div class="section-heading">
-            <p class="eyebrow">About</p>
-            <h2>Program leadership for complex technical environments.</h2>
-          </div>
-          <div class="about-layout">
-            <div class="about-copy">
-              <p>
-                I am a Principal Technical Program Manager with experience
-                leading initiatives where AI and automation are central to the
-                solution. I have driven global programs that improved service
-                reliability, modernized internal platforms, and delivered better
-                customer and engineering outcomes.
-              </p>
-              <p>
-                I work across complex environments, bringing teams together to
-                turn strategy into execution. My focus is roles that put AI at
-                the core of solving real-world problems at scale.
-              </p>
-            </div>
-            <div class="stat-grid">
-              <article class="stat-card">
-                <p class="stat-value">AI</p>
-                <p class="stat-label">Program strategy</p>
-              </article>
-              <article class="stat-card">
-                <p class="stat-value">Global</p>
-                <p class="stat-label">Cross-functional leadership</p>
-              </article>
-              <article class="stat-card">
-                <p class="stat-value">Cloud</p>
-                <p class="stat-label">Platform delivery</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="grid-section" id="work">
-          <div class="section-heading">
-            <p class="eyebrow">Focus areas</p>
-            <h2>What I work on.</h2>
-          </div>
-          <div class="work-list">
-            <article class="work-row">
-              <p class="work-index">01</p>
-              <div>
-                <h3>AI-driven program leadership</h3>
-                <p>
-                  Leading programs where AI and automation are part of the
-                  operating model, not just an experiment.
-                </p>
-              </div>
-              <p class="work-tag">AI</p>
-            </article>
-            <article class="work-row">
-              <p class="work-index">02</p>
-              <div>
-                <h3>Enterprise-scale delivery</h3>
-                <p>
-                  Running large cross-functional initiatives that improve
-                  reliability, execution, and operational clarity.
-                </p>
-              </div>
-              <p class="work-tag">Delivery</p>
-            </article>
-            <article class="work-row">
-              <p class="work-index">03</p>
-              <div>
-                <h3>Cloud and platform strategy</h3>
-                <p>
-                  Modernizing internal platforms and aligning technical execution
-                  with business outcomes.
-                </p>
-              </div>
-              <p class="work-tag">Platform</p>
-            </article>
-            <article class="work-row">
-              <p class="work-index">04</p>
-              <div>
-                <h3>Leadership style</h3>
-                <p>
-                  Calm under pressure, clear with stakeholders, and focused on
-                  turning strategy into execution with teams that need alignment.
-                </p>
-              </div>
-              <p class="work-tag">Leadership</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="contact-section" id="contact">
-          <p class="eyebrow">Contact</p>
-          <h2>Connect on LinkedIn.</h2>
-          <p class="contact-copy">
-            Principal Technical Program Manager based in Woodinville,
-            Washington.
+        <section class="hero hero-compact">
+          <p class="eyebrow">Sam Putnam</p>
+          <h1 class="h1-compact">
+            Things I'm building
+            <span>and planning.</span>
+          </h1>
+          <p class="lede">
+            A home base for my career, experiments and family plans. Pages marked with a lock need a password.
           </p>
-          <a class="contact-link" href="https://www.linkedin.com/in/sam-putnam-mba-2b4143a/" target="_blank" rel="noreferrer">linkedin.com/in/sam-putnam-mba-2b4143a</a>
+        </section>
+
+        <section class="grid-section">
+          <!-- Cards come from sites.json. To add a page, add an entry there. -->
+          <div class="directory" id="directory">
+            <noscript>
+              <p class="lede"><a href="work.html">Career</a> · <a href="tonophia.html">Tonophia redesign</a> · <a href="winter-break.html">Winter Break 2027</a></p>
+            </noscript>
+          </div>
         </section>
       </main>
     </div>
 
+    <script>
+      (async () => {
+        const grid = document.getElementById("directory");
+        let sites = [];
+        try {
+          sites = await (await fetch("sites.json", { cache: "no-cache" })).json();
+        } catch (e) {
+          grid.innerHTML = '<p class="lede"><a href="work.html">Career</a></p>';
+          return;
+        }
+        for (const s of sites) {
+          const a = document.createElement("a");
+          a.className = "site-card";
+          a.href = s.href;
+          const tag = document.createElement("p");
+          tag.className = "site-tag";
+          tag.textContent = s.tag;
+          const h = document.createElement("h3");
+          h.textContent = s.title;
+          if (s.locked) {
+            const lock = document.createElement("span");
+            lock.className = "lock";
+            lock.textContent = "🔒";
+            lock.setAttribute("aria-label", "password required");
+            h.append(" ", lock);
+          }
+          const p = document.createElement("p");
+          p.textContent = s.blurb;
+          const go = document.createElement("span");
+          go.className = "site-go";
+          go.setAttribute("aria-hidden", "true");
+          go.textContent = "→";
+          a.append(tag, h, p, go);
+          grid.append(a);
+        }
+      })();
+    </script>
     <script src="./script.js"></script>
   </body>
 </html>

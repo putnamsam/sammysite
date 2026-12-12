@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Career",
+    "tag": "Work",
+    "href": "work.html",
+    "blurb": "Principal Technical Program Manager. AI-driven program leadership, service reliability, and platform delivery.",
+    "locked": false
+  },
+  {
+    "title": "Tonophia redesign",
+    "tag": "Lab",
+    "href": "tonophia.html",
+    "blurb": "Three photography-site concepts side by side: Darkroom, Sport and Dose.",
+    "locked": true
+  },
+  {
+    "title": "Winter Break 2027",
+    "tag": "Trips",
+    "href": "winter-break.html",
+    "blurb": "Family trip planner with the timeline, must-pack list and a vote board for the kids.",
+    "locked": true
+  }
+]
